@@ -1,17 +1,20 @@
 # REP MODE 2.0
 
-Aplicativo de treino, hidratação e evolução preparado para GitHub Pages, PWA e telas mobile.
+Este repositório será a hospedagem do REP MODE 2.0. O pacote completo preparado para GitHub Pages está disponível no arquivo ZIP entregue nesta conversa.
 
-## Publicação
-O workflow `.github/workflows/pages.yml` publica automaticamente a versão atual do aplicativo quando houver push na branch `main`. Em **Settings → Pages**, selecione **GitHub Actions** em *Build and deployment*.
+## Como colocar a versão 2.0 no ar
+
+1. Baixe e extraia `REP-MODE-2.0-GITHUB-PAGES.zip`.
+2. Abra a pasta `REP-MODE-2.0` e envie **o conteúdo dela** para a raiz deste repositório, substituindo o `index.html` antigo e adicionando `app.js`, `styles.css`, `sw.js`, `manifest.webmanifest` e `icon.svg`.
+3. Em **Settings → Pages → Build and deployment**, escolha **GitHub Actions**.
+4. O workflow `Deploy REP MODE to GitHub Pages` será executado ao detectar os arquivos do aplicativo na branch `main`.
 
 URL esperada: https://csumba090909-cloud.github.io/Treino/
 
-## Mobile e PWA
-Interface responsiva para celulares estreitos (320 px ou mais), tablets e desktop. O projeto usa caminhos relativos para funcionar sob `/Treino/`; inclui manifest, ícones e Service Worker. O modo offline fica disponível após o primeiro carregamento online em navegadores compatíveis.
+## Compatibilidade
 
-## Estrutura e dependências
-O workflow extrai os arquivos estáticos de um pacote versionado em `.github/rep-mode-assets/` e publica o conteúdo da pasta `public/`. Não exige servidor, Node ou Python no dispositivo do usuário.
+O aplicativo é estático, não precisa de servidor, Node ou Python. Os recursos usam caminhos relativos para funcionar no subdiretório `/Treino/`. A interface é responsiva para celular, tablet e desktop; o manifest e o Service Worker habilitam instalação e cache offline em navegadores compatíveis.
 
-## Dados
-Os registros ficam no armazenamento local de cada navegador e não são sincronizados automaticamente entre aparelhos. Use o recurso de backup JSON para transferir ou guardar seus dados.
+## Dados e privacidade
+
+Os registros ficam no armazenamento local do navegador. Eles não são sincronizados automaticamente entre dispositivos. Use a função de backup JSON para exportar ou transferir seus dados.
