@@ -1,0 +1,18 @@
+REP MODE 2.0 — RELATÓRIO DE VALIDAÇÃO
+Data: 21/12/2026
+
+VALIDAÇÕES EXECUTADAS
+- Sintaxe JavaScript (app.js): aprovada com node --check.
+- Sintaxe JavaScript do Service Worker (sw.js): aprovada com node --check.
+- Parsing do CSS (styles.css): aprovado.
+- Manifest PWA: JSON válido; display standalone; ícones 192x192 e 512x512 presentes.
+- Integridade dos arquivos referenciados pelo index.html: aprovada.
+- Comparação do plano novo contra o HTML original: 5 treinos e 30 exercícios conferidos; nomes, séries, faixas de repetições, descansos, observações de segurança e cardio preservados.
+- Teste de runtime em ambiente DOM simulado: dashboard, abas, hidratação, checklist, meta diária histórica, fluxo completo de treino PUSH, registro de séries, PRs, modal de pós-treino, validação de backup e migração da chave antiga aprovados.
+- Uso de alert() / confirm() nativos: nenhum encontrado no código.
+
+LIMITAÇÃO DA VALIDAÇÃO
+Não foi possível executar uma inspeção visual completa nem instalar o PWA em um navegador/dispositivo real neste ambiente. A instalação e o Service Worker exigem HTTPS ou localhost; abrir index.html diretamente por file:// não ativa o modo offline instalável.
+
+DADOS
+O aplicativo usa armazenamento local do navegador. A primeira abertura migra os dados legados da chave "repmode" para "repmode-v2" sem apagar a chave antiga. Faça um backup JSON antes de limpar o navegador ou trocar de dispositivo.

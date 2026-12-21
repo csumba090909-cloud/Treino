@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0B0A10">
+  <meta name="description" content="REP MODE 2.0 — assistente pessoal de treino, hidratação e evolução.">
+  <meta name="color-scheme" content="dark">
+  <title>REP MODE 2.0</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header id="topbar" class="topbar"></header>
+    <main id="view" class="view" tabindex="-1"></main>
+    <div id="floating" class="floating-root"></div>
+    <nav id="bottom-nav" class="bottom-nav" aria-label="Navegação principal"></nav>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <script src="./app.js" defer></script>
+</body>
+</html>
